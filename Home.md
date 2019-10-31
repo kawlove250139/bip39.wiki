@@ -1,0 +1,2 @@
+Welcome to the bip39 wiki!
+a6759a2aebb861172144dd6b⁸1597c0cebfc7f5c5
